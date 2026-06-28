@@ -1,0 +1,63 @@
+{% extends "layout.html" %}
+
+{% block title %}
+Login
+{% endblock %}
+
+{% block content %}
+
+<div class="container py-5">
+
+    <div class="row justify-content-center">
+
+        <div class="col-lg-5">
+
+            <div class="card shadow border-0 p-5">
+
+                <div class="text-center mb-4">
+
+                    <i class="bi bi-person-circle display-1 text-primary"></i>
+
+                    <h2 class="fw-bold mt-3">
+                        Welcome to CivicConnect
+                    </h2>
+
+                    <p class="text-muted">
+                        Sign in to report and track complaints.
+                    </p>
+
+                </div>
+
+                <button
+    id="googleLogin"
+    class="btn btn-danger btn-lg w-100 mb-3">
+
+    Continue with Google
+
+</button>
+
+                <div class="text-center my-3">
+                    <strong>OR</strong>
+                </div>
+
+                <input
+                    type="text"
+                    class="form-control form-control-lg mb-3"
+                    placeholder="Enter Mobile Number">
+
+                <button class="btn btn-primary btn-lg w-100">
+                    Send OTP
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/login.js') }}"></script>
+{% endblock %}

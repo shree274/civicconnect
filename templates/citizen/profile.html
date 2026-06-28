@@ -1,0 +1,55 @@
+{% extends "layout.html" %}
+
+{% block title %}
+My Profile
+{% endblock %}
+
+{% block content %}
+
+<div class="container py-5">
+
+    <div class="card shadow border-0">
+
+        <div class="card-body text-center p-5">
+
+            <i class="bi bi-person-circle display-1 text-primary"></i>
+
+            <h2 class="mt-3">Welcome, Citizen</h2>
+
+            <p class="text-muted">
+                Complete your profile to start reporting complaints.
+            </p>
+
+            <hr>
+
+            <div class="row mt-4">
+
+                <div class="col-md-3">
+                    <h4>0</h4>
+                    <p>Complaints</p>
+                </div>
+
+                <div class="col-md-3">
+                    <h4>0</h4>
+                    <p>Resolved</p>
+                </div>
+
+                <div class="col-md-3">
+                    <h4>0</h4>
+                    <p>Points</p>
+                </div>
+
+                <div class="col-md-3">
+                    <h4># --</h4>
+                    <p>Leaderboard Rank</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

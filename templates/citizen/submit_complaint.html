@@ -1,0 +1,115 @@
+{% extends "layout.html" %}
+
+{% block title %}
+Submit Complaint
+{% endblock %}
+
+{% block content %}
+
+<div class="container py-5">
+
+    <div class="card shadow-lg border-0">
+
+        <div class="card-body p-5">
+
+            <h2 class="fw-bold mb-4">
+                Submit Complaint
+            </h2>
+
+            <form id="complaintForm">
+
+                <div class="mb-3">
+                    <label class="form-label">Complaint Title</label>
+                    <input
+                        type="text"
+                        class="form-control"
+                        id="title"
+                        required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Description</label>
+
+                    <textarea
+                        class="form-control"
+                        rows="5"
+                        id="description"
+                        required></textarea>
+                </div>
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+                        Department
+                    </label>
+
+                    <select
+                        class="form-select"
+                        id="department">
+
+                        <option>Road & Highways</option>
+                        <option>Water Supply</option>
+                        <option>Electricity</option>
+                        <option>Police</option>
+                        <option>Sanitation</option>
+
+                    </select>
+
+                </div>
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+                        Upload Image
+                    </label>
+
+                    <input
+                        type="file"
+                        class="form-control"
+                        id="image">
+
+                </div>
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+                        Location
+                    </label>
+
+                    <input
+                        type="text"
+                        class="form-control"
+                        id="location"
+                        readonly>
+
+                    <button
+                        type="button"
+                        id="getLocation"
+                        class="btn btn-outline-primary mt-2">
+
+                        Get Current Location
+
+                    </button>
+
+                </div>
+
+                <button
+                    type="submit"
+                    class="btn btn-primary btn-lg">
+
+                    Submit Complaint
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/complaint.js') }}"></script>
+{% endblock %}
